@@ -1,3 +1,7 @@
 This is Git Experiment 2.
+<<<<<<< HEAD
 hlo changeddddddddddddddd
 lodaayaaaa
+=======
+This line was added in the UID branch.
+>>>>>>> b0fadab (Modified UID_Name file in UID branch)
